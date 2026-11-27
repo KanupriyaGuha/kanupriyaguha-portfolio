@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Download } from "lucide-react";
-import { Typewriter } from "./Typewriter";
 
 export function Hero() {
   return (
@@ -10,12 +9,11 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.1 }}
-          className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1.05]"
+          className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-normal leading-[1.05]"
         >
           Kanupriya Guha
-          <br />
-          <span className="text-gradient">
-            <Typewriter words={["Data Engineer", "ML Engineer", "Pipeline Builder", "Analytics Developer"]} />
+          <span className="text-gradient mt-4 block text-3xl sm:text-4xl md:text-5xl">
+            Business &amp; Data Analyst
           </span>
         </motion.h1>
 
@@ -23,12 +21,20 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.25 }}
-          className="mt-8 max-w-2xl text-lg md:text-xl text-muted-foreground leading-relaxed"
+          className="mt-8 max-w-3xl text-xl md:text-2xl font-semibold leading-relaxed text-foreground"
         >
-          Building data pipelines, ML systems, and analytics at scale.
-          <br />
-          <span className="text-sm md:text-base text-muted-foreground/70 mt-2 block">
-            MS Data Science · NLP · LLMs · RAG · PySpark · Delta Lake
+          Turning data into clearer business decisions.
+        </motion.p>
+
+        <motion.p
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.32 }}
+          className="mt-4 max-w-3xl text-base md:text-lg text-muted-foreground leading-relaxed"
+        >
+          Business and data analyst with 3+ years of experience using SQL, Power BI, Tableau, and Python to improve reporting, understand performance, and support operational decisions.
+          <span className="text-sm md:text-base text-muted-foreground/70 mt-4 block">
+            SQL · Power BI · Tableau · Excel · Python · Business Intelligence · Product &amp; Operations Analytics
           </span>
         </motion.p>
 
@@ -36,7 +42,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="mt-12 flex flex-wrap gap-4"
+          className="mt-8 flex flex-wrap gap-4"
         >
           <a
             href="#projects"

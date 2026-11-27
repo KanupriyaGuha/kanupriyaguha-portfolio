@@ -12,10 +12,12 @@ import { Contact } from "@/components/Contact";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Kanupriya Guha — Data Engineer & ML Engineer" },
-      { name: "description", content: "Portfolio of Kanupriya Guha — Data Engineer and ML Engineer building data pipelines, ML systems, and analytics at scale. PySpark, Delta Lake, LLMs, RAG." },
-      { property: "og:title", content: "Kanupriya Guha — Data Engineer & ML Engineer" },
-      { property: "og:description", content: "Building data pipelines, ML systems, and analytics at scale." },
+      { title: "Kanupriya Guha — Business & Data Analyst" },
+      { name: "description", content: "Kanupriya Guha is a business and data analyst with 3+ years of experience using SQL, Power BI, Tableau, and Python to improve reporting and support operational decisions." },
+      { property: "og:title", content: "Kanupriya Guha — Business & Data Analyst" },
+      { property: "og:description", content: "Turning data into clearer business decisions." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Index,

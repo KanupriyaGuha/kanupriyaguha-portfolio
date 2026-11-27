@@ -1,12 +1,12 @@
 import { motion } from "framer-motion";
-import { Database, Brain, Code2, Cloud } from "lucide-react";
+import { BarChart3, Briefcase, Database, Brain } from "lucide-react";
 import { Section } from "./Section";
 
 const groups = [
-  { icon: Database, title: "Data Engineering", items: ["PySpark", "Delta Lake", "Databricks", "SQL", "dbt", "Airflow", "ETL"] },
-  { icon: Brain, title: "Machine Learning", items: ["PyTorch", "TensorFlow", "Scikit-learn", "HuggingFace", "LLMs", "RAG"] },
-  { icon: Code2, title: "Languages & Tools", items: ["Python", "SQL", "Java", "Git", "Docker"] },
-  { icon: Cloud, title: "Cloud & Platforms", items: ["AWS", "GCP", "Databricks", "Streamlit", "FastAPI"] },
+  { icon: BarChart3, title: "Analytics & BI", items: ["SQL", "Power BI", "Tableau", "Excel", "Python", "Pandas", "A/B Testing", "KPI Reporting", "Data Quality", "Dashboarding"] },
+  { icon: Briefcase, title: "Business & Operations", items: ["Business Reporting", "Process Improvement", "Salesforce", "SAP", "Stakeholder Communication", "Agile/Scrum"] },
+  { icon: Database, title: "Data Platforms", items: ["Databricks", "PySpark", "Delta Lake", "ETL"] },
+  { icon: Brain, title: "Additional Technical Skills", items: ["Machine Learning", "NLP", "LLMs", "PyTorch", "TensorFlow", "Scikit-learn", "Hugging Face", "RAG"] },
 ];
 
 export function Skills() {

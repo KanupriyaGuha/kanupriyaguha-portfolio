@@ -12,10 +12,10 @@ type Role = {
 
 const roles: Role[] = [
   {
-    title: "Data & Technical Systems (Volunteer)",
+    title: "Web Systems Developer (Volunteer)",
     company: "Your Hearing Dog Inc.",
     location: "Remote, USA",
-    period: "Jun 2025 – Present",
+    period: "August 2025 – August 2026",
     bullets: [
       "Developed and maintained web-based systems using HTML, CSS, JavaScript, and WordPress, supporting organizational workflows and ensuring system reliability through monitoring and backup practices.",
       "Analyzed user behavior and traffic data to identify performance bottlenecks and optimization opportunities.",

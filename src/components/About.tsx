@@ -14,10 +14,7 @@ export function About() {
           className="md:col-span-2 glass glass-hover rounded-2xl p-8 md:p-10"
         >
           <p className="text-lg md:text-xl leading-relaxed text-muted-foreground">
-            I'm a <span className="text-foreground">Data Engineer</span> with 3+ years of
-            experience building scalable data pipelines, NLP systems, and analytics dashboards. MS in Data Science from Rowan University (2025).
-            I specialize in <span className="text-foreground">PySpark, Delta Lake, LLMs, RAG,</span> and
-            end-to-end ML systems.
+            I’m a business-focused data analyst with 3+ years of experience turning operational and customer data into useful reporting and recommendations. My work has included performance dashboards, cohort analysis, financial reporting, CRM workflow improvements, and data quality checks. I enjoy connecting the analysis to the decision a team needs to make. I completed my MS in Data Science at Rowan University in August 2025.
           </p>
         </motion.div>
         <motion.div
@@ -34,7 +31,7 @@ export function About() {
             <div className="text-xs uppercase tracking-widest text-muted-foreground mb-2">Education</div>
             <div className="font-semibold">MS Data Science</div>
             <div className="text-sm text-muted-foreground">Rowan University</div>
-            <div className="text-xs text-violet-400 mt-1">Class of 2025</div>
+            <div className="text-xs text-violet-400 mt-1">Completed August 2025</div>
           </div>
           <div className="pt-5 border-t border-white/5">
             <div className="font-semibold">BS Computer Applications</div>

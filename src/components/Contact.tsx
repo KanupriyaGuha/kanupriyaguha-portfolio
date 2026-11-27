@@ -1,10 +1,9 @@
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, MapPin, Phone } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin } from "lucide-react";
 
 const items = [
   { Icon: Mail, label: "Email", value: "kanupriyaguha25@gmail.com", href: "mailto:kanupriyaguha25@gmail.com" },
-  { Icon: Phone, label: "Phone", value: "856-347-6694", href: "tel:+18563476694" },
-  { Icon: MapPin, label: "Location", value: "New York City, NY" },
+  { Icon: MapPin, label: "Location", value: "India" },
   { Icon: Github, label: "GitHub", value: "github.com/kanupriyaguha", href: "https://github.com/kanupriyaguha" },
   { Icon: Linkedin, label: "LinkedIn", value: "linkedin.com/in/kanupriyaguha", href: "https://linkedin.com/in/kanupriyaguha" },
 ];
@@ -56,17 +55,10 @@ export function Contact() {
                 <div key={it.label}>{inner}</div>
               );
             };
-            const top = items.slice(0, 3);
-            const bottom = items.slice(3);
             return (
-              <>
-                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-4">
-                  {top.map(renderCard)}
-                </div>
-                <div className="grid sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
-                  {bottom.map(renderCard)}
-                </div>
-              </>
+              <div className="grid sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
+                {items.map(renderCard)}
+              </div>
             );
           })()}
         </motion.div>
