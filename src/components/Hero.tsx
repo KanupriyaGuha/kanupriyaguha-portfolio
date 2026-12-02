@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Download } from "lucide-react";
+import resumeAsset from "@/assets/Kanupriya-Guha-Resume.pdf.asset.json";
 
 export function Hero() {
   return (
@@ -51,7 +52,8 @@ export function Hero() {
             View Projects <ArrowRight className="h-4 w-4" />
           </a>
           <a
-            href="#"
+            href={resumeAsset.url}
+            download="Kanupriya-Guha-Resume.pdf"
             className="glass glass-hover inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-medium"
           >
             <Download className="h-4 w-4" /> Download Resume

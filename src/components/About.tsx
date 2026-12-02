@@ -31,7 +31,7 @@ export function About() {
             <div className="text-xs uppercase tracking-widest text-muted-foreground mb-2">Education</div>
             <div className="font-semibold">MS Data Science</div>
             <div className="text-sm text-muted-foreground">Rowan University</div>
-            <div className="text-xs text-violet-400 mt-1">Completed August 2025</div>
+            <div className="text-xs text-violet-400 mt-1">Class of 2025</div>
           </div>
           <div className="pt-5 border-t border-white/5">
             <div className="font-semibold">BS Computer Applications</div>
