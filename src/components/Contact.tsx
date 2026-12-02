@@ -10,7 +10,7 @@ const items = [
 
 export function Contact() {
   return (
-    <section id="contact" className="relative py-32 px-6 lg:px-10">
+    <section id="contact" className="relative scroll-mt-24 py-32 px-6 lg:px-10">
       <div className="mx-auto max-w-4xl text-center">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

@@ -3,7 +3,7 @@ import { ReactNode } from "react";
 
 export function Section({ id, eyebrow, title, children }: { id: string; eyebrow: string; title: string; children: ReactNode }) {
   return (
-    <section id={id} className="relative py-32 px-6 lg:px-10">
+    <section id={id} className="relative scroll-mt-24 py-32 px-6 lg:px-10">
       <div className="mx-auto max-w-7xl">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
