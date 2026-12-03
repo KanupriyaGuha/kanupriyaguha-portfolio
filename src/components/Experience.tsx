@@ -25,7 +25,7 @@ const roles: Role[] = [
   {
     title: "Business Operations Intern",
     company: "Knowles Teacher Initiative",
-    location: "Morristown, NJ",
+    location: "Moorestown, NJ",
     period: "May – Aug 2024",
     bullets: [
       "Administered SAP financial system tracking $80K in fellowship funding and delivered SQL-based financial reporting ensuring data integrity, compliance, and audit readiness for a nonprofit serving 600+ Fellows across 42 states.",
@@ -36,7 +36,7 @@ const roles: Role[] = [
   {
     title: "Data Analyst",
     company: "KK Educational Services",
-    location: "Bengaluru, India",
+    location: "Surat, India",
     period: "Jun 2020 – Jul 2023",
     bullets: [
       "Built 8+ Power BI and Tableau dashboards on SQL-cleaned datasets, delivering real-time visibility into performance and attendance trends for 200+ student records across academic, enrollment, and compliance reporting.",
